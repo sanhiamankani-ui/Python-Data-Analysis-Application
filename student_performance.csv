@@ -1,0 +1,13 @@
+Student_ID,Name,Age,Gender,Course,Study_Hours,Attendance,Marks
+101,Ayesha,20,Female,Computer Science,4,90,85
+102,Ali,21,Male,Computer Science,2,75,68
+103,Sara,19,Female,Software Engineering,5,95,92
+104,Ahmed,22,Male,Computer Science,3,80,74
+105,Hina,20,Female,Software Engineering,6,98,96
+106,Usman,21,Male,Data Science,2,60,55
+107,Zara,19,Female,Data Science,4,88,82
+108,Bilal,23,Male,Software Engineering,1,50,45
+109,Maria,20,Female,Computer Science,5,92,89
+110,Hamza,22,Male,Data Science,3,78,70
+111,Noor,21,Female,Software Engineering,4,85,80
+112,Saad,20,Male,Data Science,2,65,60
